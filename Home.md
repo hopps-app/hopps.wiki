@@ -1,0 +1,3 @@
+# Willkommen bei Hopps – Eurer neuen Buchhaltungssoftware für Vereine
+
+Hopps ist eine cloudbasierte, Open-Source-Buchhaltungssoftware, die speziell für die Bedürfnisse von Vereinen entwickelt wurde. Unser Ziel ist es, Vereine dabei zu unterstützen, sich auf ihre wesentlichen Ziele und Angebote zu konzentrieren, während wir uns um die Buchhaltung kümmern. Durch den Einsatz von künstlicher Intelligenz (AI) wird die Buchhaltung nicht nur effizienter, sondern auch stressfrei und benutzerfreundlich.
