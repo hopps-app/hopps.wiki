@@ -36,3 +36,34 @@ Jetzt kann man sich mit `ssh hopps.app` ohne Passwort einloggen.
 * hopps.app
 
 Login nur via SSH Keys. @d135_1r43 vergibt den Zugang. 
+
+## Docker
+Es ist die `docker engine` mit dem `docker compose` Plugin installiert.  
+Diese sind mittels  dem Paket-Manager `apt` nach der [offiziellen Dokumentation](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository) installiert.
+
+### Portainer
+Portainer wird zum Management der Docker Container verwendet.  
+Derzeit ist Portainer unter [https://128.140.14.118:9443](https://128.140.14.118:9443) abrufbar. Hier ist es möglich sich mit dem GitHub Account anzumelden.
+
+Ports: 
+* `9443`
+* `8000`
+
+#### OAuth GitHub Credentials
+* Erstelle eine Client ID und Client Secret nach [https://docs.github.com/en/enterprise-cloud@latest/apps/oauth-apps/building-oauth-apps/creating-an-oauth-app](https://docs.github.com/en/enterprise-cloud@latest/apps/oauth-apps/building-oauth-apps/creating-an-oauth-app)
+* Nutze die ID und das Secret für Portainer
+
+#### Custom OAuth
+Da die Build-In OAuth Konfiguration für GitHub ein Business Feature ist wurden die Information [manuell hinzugefügt](https://docs.portainer.io/admin/settings/authentication/oauth#custom): 
+* Client ID: `GitHub OAuth Application`
+* Client Secret: `GitHub OAuth Application`
+* Authorization URL: `https://github.com/login/oauth/authorize`
+* Access token URL: `https://github.com/login/oauth/access_token`
+* Resource URL: `https://api.github.com/user`
+* Redirect URL: `https://128.140.15.118:9443`
+* Logout URL: `https://github.com/logout`
+* User Identifier: `name`
+* Scopes: `id,email,name`
+
+Die URLs hierfür wurden der [GitHub Dokumentation](https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps) entnommen 
+
