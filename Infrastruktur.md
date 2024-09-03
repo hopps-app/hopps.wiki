@@ -70,3 +70,8 @@ Die URLs hierfür wurden der [GitHub Dokumentation](https://docs.github.com/en/a
 ### MinIO
 MinIO ist unter folgender IP zu erreichen:
 [http://128.140.15.118:9001/](http://128.140.15.118:9001/)
+
+### NGINX Proxy Manager
+* wird als Reverse Proxy Management genutzt
+Erreichbar unter:
+[http://128.140.15.118:81/](http://128.140.15.118:81/)
