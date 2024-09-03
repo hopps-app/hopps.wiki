@@ -67,3 +67,6 @@ Da die Build-In OAuth Konfiguration für GitHub ein Business Feature ist wurden 
 
 Die URLs hierfür wurden der [GitHub Dokumentation](https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps) entnommen 
 
+### MinIO
+MinIO ist unter folgender IP zu erreichen:
+[http://128.140.15.118:9001/](http://128.140.15.118:9001/)
