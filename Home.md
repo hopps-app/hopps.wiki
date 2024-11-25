@@ -23,5 +23,5 @@ Das Glossar sollte während des gesamten Projektverlaufs aktiv gepflegt und erwe
 | Belegdaten                 | Receipt Data            | Strukturierte Daten, die z. B. aus der Analyse eines AI-Services für einen Beleg kommen. |
 | Genehmigung                | Approval                | Die Aktivität, durch die ein Antrag oder eine Aktion bestätigt wird.             |
 | Ablehnung                  | Rejection               | Die Aktivität, durch die ein Antrag oder eine Aktion abgelehnt wird.             |
-| Bommel                    | ??? (pompom, bommel) ??? | Kann den Verein, Projekte, Abteilungen oder andere Strukturen, an denen Buchungen angeheftet werden können, repräsentieren. |
-| Bommelwart                | ???                     | Die Person, die für die Finanzen eines Bommels und aller darunterliegenden Bommel verantwortlich ist. |
+| Bommel                    | Bobble  | Kann den Verein, Projekte, Abteilungen oder andere Strukturen, an denen Buchungen angeheftet werden können, repräsentieren. |
+| Bommelwart                | Bobble keeper      | Die Person, die für die Finanzen eines Bommels und aller darunterliegenden Bommel verantwortlich ist. |
