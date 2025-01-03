@@ -75,3 +75,13 @@ MinIO ist unter folgender IP zu erreichen:
 * wird als Reverse Proxy Management genutzt
 Erreichbar unter:
 [http://128.140.15.118:81/](http://128.140.15.118:81/)
+
+## DevOps Setup
+In unserer Kubernetes Umgebung verwenden wir [FluxCD](https://fluxcd.io/) für das automatische Rollout (GitOps).
+Für das lokale Setup werden folgende Tools benötigt:
+- [sops](https://github.com/getsops/sops)
+- [age](https://github.com/FiloSottile/age)
+
+Der private Key für die Entschlüsselung von bestehenden Secrets kann in unserem Password-Safe gefunden werden.
+
+Die Kubernetes Manifeste können unter folgendem Pfad gefunden werden: 
