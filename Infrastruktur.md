@@ -84,4 +84,36 @@ Für das lokale Setup werden folgende Tools benötigt:
 
 Der private Key für die Entschlüsselung von bestehenden Secrets kann in unserem Password-Safe gefunden werden.
 
-Die Kubernetes Manifeste können unter folgendem Pfad gefunden werden: 
+Die Kubernetes Manifeste können unter folgendem Pfad gefunden werden: https://github.com/hopps-app/hopps/tree/main/kubernetes/hopps
+
+### Neue Secrets hinzufügen
+1. Lege eine .env mit dem folgenden Namensschema an "*-decrypted.env" an
+
+2. Verschlüsseln der .env Datei
+```BASH
+sops -e *-decrypted.env > *-encrypted.env
+```
+
+3. Secret in kustomization.yaml aufnehmen
+```YAML
+# ...
+secretGenerator:
+  # neues Secret
+  - name: <secret-name>
+    envs:
+      - secrets/*-encrypted.env
+```
+
+### Bestehendes Secret bearbeiten
+1. Private Key aus vaultwarden herunterladen
+2. Secret ablegen
+  - Windows: `%AppData%\sops\age\keys.txt`
+  - Linux: `$HOME/.config/sops/age/keys.txt`
+  - macOS: `$HOME/Library/Application Support/sops/age/keys.txt`
+3. Secret updaten
+  - a. Secret mit Texteditor bearbeiten `sops *-encrypted.env`
+  - b. Secret decrypten `sops -d *-encrypted.env > *-decrypted.env` und bearbeiten und dann neu verschlüsseln `sops -e *-decrypted.env > *-encrypted.env`
+
+
+
+
