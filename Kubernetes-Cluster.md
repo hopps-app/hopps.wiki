@@ -40,7 +40,7 @@ secretGenerator:
 ## Connect Local Lens with Flux Multicluster
 1. Install [Lens](https://k8slens.dev/download). (It also installs [kubectl](https://kubernetes.io/de/docs/tasks/tools/install-kubectl/) if not installed, yet)
 2. Create an Account in Lens, if not already existing. You may also use your Github Account.
-3. Copy the complete Notes section from the [Vaultwarden Kubernetes Cluster Config](https://vault.hopps.cloud/#/vault?organizationId=77bc3073-7372-488e-995c-2cd208f6cbb0&itemId=22fd4a66-8e95-49f3-bd21-b0d7b023351f) to your local user directory `~/.kube/config`. The name of the file is not important, but the standard would be something with `config`
+3. Copy the complete Notes section from the [Vaultwarden Kubernetes Cluster Config](https://vault.hopps.cloud/#/vault?organizationId=77bc3073-7372-488e-995c-2cd208f6cbb0&itemId=22fd4a66-8e95-49f3-bd21-b0d7b023351f) to your local user directory `~/.kube/`. The name of the file is not important, but the standard would be something with `config`
 4. After this, you might need to close Lens. On windows, ensure to really close the process via TaskManager or by clicking on the Lens Icon in your tasklist with right click and hit the 'Close' Button.
 5. Now you should see a new Cluster in Your Local Kubeconfigs in Lens. But, it is still red, because you need to configure the Namespace.
 
