@@ -7,6 +7,11 @@ Für das lokale Setup werden folgende Tools benötigt:
 
 Der private Key für die Entschlüsselung von bestehenden Secrets kann in unserem [Password-Safe](https://vault.hopps.cloud/#/vault?organizationId=77bc3073-7372-488e-995c-2cd208f6cbb0&itemId=b9190454-220a-4a4c-b6ff-5bbf9a4a1692) gefunden werden.
 
+Put the content in a file called keys.txt:
+- Mac: /Users/<YOUR USERNAME>/Library/Application\ Support/sops/age/keys.txt
+- Windows: ? somewhere in appdata ? 
+- Linux: ?
+
 Die Kubernetes Manifeste können unter folgendem Pfad gefunden werden: https://github.com/hopps-app/hopps/tree/main/kubernetes/hopps
 
 ### Neue Secrets hinzufügen
