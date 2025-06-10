@@ -18,6 +18,8 @@ Das Glossar sollte während des gesamten Projektverlaufs aktiv gepflegt und erwe
 | Transaktion                | Transaction             | Ein einzelner finanzieller Vorgang, z. B. eine Zahlung oder eine Buchung.      |
 | Buchung   ???              | Booking     ???         | Repräsentiert eine buchhalterische Buchung, die im Hintergrund die zugehörigen Kontobewegungen nach SK03 oder SK04 referenzieren kann. |
 | Beleg                      | Receipt                 | Ein Dokument, das eine finanzielle Transaktion nachweist. Beispiele sind Quittungen, Überweisungsbelege oder Kassenbons. |
+| Einnahme                      | Intake                 | A receipt that represents incoming value. |
+| Ausgabe                      | Expense                 | A receipt that represents outgoing value. |
 | Rechnung                   | Invoice                 | Ein Dokument, das eine Forderung für gelieferte Waren oder erbrachte Dienstleistungen enthält, häufig mit Zahlungsbedingungen. |
 | Rechnungsdaten             | Invoice Data            | Strukturierte Daten, die z. B. aus der Analyse eines AI-Services für eine Rechnung kommen. |
 | Belegdaten                 | Receipt Data            | Strukturierte Daten, die z. B. aus der Analyse eines AI-Services für einen Beleg kommen. |
