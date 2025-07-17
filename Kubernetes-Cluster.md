@@ -52,7 +52,7 @@ secretGenerator:
 ![image](https://github.com/user-attachments/assets/0918401a-1445-4cbe-822f-68979271842d)
 
 6. Right click on the Cluster Name. In this case "default" and then click "Show cluster Settings".
-7. Navigate to "Namespaces" and enter `hopps-dev`. Hit Enter. Now right click on the Cluster and hit "Disconnect" and then "Connect" again, to refresh the Namespace Settings. Now you should be able to see everything.
+7. Navigate to "Namespaces" and enter `hopps-dev`. Hit Enter. Add two more namespaces: `hopps-demo`, `hopps-prod` Now right click on the Cluster and hit "Disconnect" and then "Connect" again, to refresh the Namespace Settings. Now you should be able to see everything.
 
 ![image](https://github.com/user-attachments/assets/f5362e87-6911-4fce-a783-0cb2a068d73c)
 
